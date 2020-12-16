@@ -29,13 +29,11 @@ Depth-first search (DFS) is an algorithm for traversing or searching tree or gra
 #-------------->**Realizations**<-----------------------# 
 
   1.     public DWGraph_Algo() 
-    
-    // A constructor that creates a new graph without values
+        // A constructor that creates a new graph without values
    
-   ---------------  
+---------------  
  2.   
         public DWGraph_Algo(directed_weighted_graph g)
-        
         // init to graph
 
 
@@ -123,7 +121,9 @@ Depth-first search (DFS) is an algorithm for traversing or searching tree or gra
 ---------------
 9.
         private void dfs(int key, directed_weighted_graph g)
-             V
+             
+
+             Function description
              * Goes through all the vertices and sides of the graph.
              * First check if we have passed the vertex in each operation of the recursion.
              * Then marks the vertex we went through.
@@ -139,10 +139,9 @@ Depth-first search (DFS) is an algorithm for traversing or searching tree or gra
              * @param key-vertex start.
 ---------------
 10.
-        private void dijkstra(int start, int end)/ /    
-        |     Function description
-               V
+        private void dijkstra(int start, int end) 
 
+        Function description
         Dijkstra's algorithm useful to find the shortest path between two given nodes,
          * in a weighted directed graph. It picks the unvisited vertex with the lowest distance,
          * calculates the distance through it to each unvisited neighbor, and updates
