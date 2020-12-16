@@ -12,3 +12,10 @@
 
 
 **Game Client**
+
+   * [Ex2](https://github.com/hay2202/OOP-Ex2/wiki/Ex2)
+   * [Arena](https://github.com/hay2202/OOP-Ex2/wiki/Arena)
+   * [CL_Agent](https://github.com/hay2202/OOP-Ex2/wiki/CL_Agent)
+   * [CL_Pokemon](https://github.com/hay2202/OOP-Ex2/wiki/CL_Pokemon)
+   * [MyFrame](https://github.com/hay2202/OOP-Ex2/wiki/MyFrame)
+   * [MyPanel](https://github.com/hay2202/OOP-Ex2/wiki/MyPanel)
