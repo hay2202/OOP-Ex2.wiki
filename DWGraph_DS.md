@@ -5,13 +5,13 @@
 - int Mc - Responsible for the number of actions performed on the changes in the graph
 - int numOfEdges - Count the edge in the graph
 
--int numOfNodes - Count the node in the graph
+- int numOfNodes - Count the node in the graph
 
 - HashMap<Integer, node_data> Nodes - Contains all vertices in the graph
 
--HashMap<Integer, HashMap<Integer, edge_data>> Edges- Contains all edge in the graph
+- HashMap<Integer, HashMap<Integer, edge_data>> Edges- Contains all edge in the graph
 
--HashMap<Integer, HashMap<Integer, Double>> destToSrc - a map of incoming edges to the node .
+- HashMap<Integer, HashMap<Integer, Double>> destToSrc - a map of incoming edges to the node .
 
 #--------------------------->**Realizations**<--------------------------------# 
     
