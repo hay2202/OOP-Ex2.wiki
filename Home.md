@@ -18,16 +18,16 @@ There is two package in project:
 ### **first insert your ID:**
 
 
-![](https://github.com/hay2202/OOP-Ex2/blob/master/images_wiki/login%20id.png) 
+![](https://github.com/hay2202/OOP-Ex2/blob/master/doc/login%20id.png) 
 
 
 ### **Your're almost there just choose the level you wish to play (from 0 to 23):**
 
-![](https://github.com/hay2202/OOP-Ex2/blob/master/images_wiki/level.png)
+![](https://github.com/hay2202/OOP-Ex2/blob/master/doc/level.png)
 
 
 ### THE GAME
-![](https://github.com/hay2202/OOP-Ex2/blob/master/images_wiki/game.png)
+![](https://github.com/hay2202/OOP-Ex2/blob/master/doc/game.png)
 
 
 
