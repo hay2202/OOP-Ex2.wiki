@@ -19,10 +19,10 @@
  
  --->constructor--->  public Edge (int src, int dest, double weight)
  
-`------------------**Realizations of  Interfaces**-------------------`
+`------------------ **Realizations of  Interfaces** -------------------`
  
  
-1.    @Override
+1.         @Override
             public int getSrc() 
 
         //The id of the source node of this edge.
