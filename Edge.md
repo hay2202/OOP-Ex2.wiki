@@ -1,4 +1,3 @@
-uses:api
 
 # `(class)Edge`
 
