@@ -18,4 +18,17 @@ There is two package in project:
 **first insert your ID:**
 
 
+![](https://github.com/hay2202/OOP-Ex2/blob/master/images_wiki/login%20id.png) 
 
+
+
+
+
+
+**Your're almost there just choose the level you wish to play (from 0 to 23):**
+
+![](https://github.com/hay2202/OOP-Ex2/blob/master/images_wiki/level.png)
+
+
+
+![]()
