@@ -3,6 +3,7 @@
 Responsible for the vertices of a graph
 
 **`---------------> Terminology of class`**
+***
 
 - int id =  Identify the vertex we want to get.
 - int tag = Saves the length of the route from the starting point to the same vertex.
@@ -12,8 +13,9 @@ Responsible for the vertices of a graph
 
 -geo_location pos =save the position of the vertex
 
-`#--------------------------->**Realizations**<--------------------------------#`
- 
+**`#---------------------->**Realizations**<--------------------------#`**
+***
+
  //Initializes the values of the class
  
 --->constructor---> public Node(int key) 
@@ -23,7 +25,7 @@ Responsible for the vertices of a graph
 --->constructor---> public Node(int key, int tag, double weight)
 
 
-`-------------------** Realizations of Interfaces **--------------------`
+**`-------------------** Realizations of Interfaces **--------------------`**
 
 1.     @Override
         public int getKey()   
