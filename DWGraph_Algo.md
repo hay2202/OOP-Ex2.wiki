@@ -1,6 +1,6 @@
 # (class)DWGraph_Algo
 
-**------------->**Terminology of class****
+**`------------->**Terminology of class`****
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -12,7 +12,7 @@ directed_weighted_graph graph- Contains the graph we are working with
 
 HashMap<Integer, Integer> path -Contains the route from the source to the end point.
 
-#-----------> **Dijkstra Algorithm**<---------------------# 
+**`#-----------> **Dijkstra Algorithm**<---------------------#` **
 
 (From Wikipedia)
 Dijkstra's algorithm (or Dijkstra's Shortest Path First algorithm, SPF algorithm) 
@@ -24,11 +24,11 @@ represent driving distances between pairs of cities connected by a direct road (
  Dijkstra's algorithm can be used to find the shortest route between one city and all other cities. 
 
 
-#------------->**DFS Algorithm**<-------------------------# 
+**`#------------->**DFS Algorithm**<-------------------------# `**
 
 Depth-first search (DFS) is an algorithm for traversing or searching tree or graph data structures. The algorithm starts at the root node (selecting some arbitrary node as the root node in the case of a graph) and explores as far as possible along each branch before backtracking.s
 
-#-------------->**Realizations**<-----------------------# 
+**`#-------------->**Realizations**<-----------------------#`** 
 
   1.     public DWGraph_Algo() 
         // A constructor that creates a new graph without values
@@ -39,7 +39,7 @@ Depth-first search (DFS) is an algorithm for traversing or searching tree or gra
         // init to graph
 
 
-{-------------------**Realizations of Interfaces**--------------------} 
+**`-------------------**Realizations of Interfaces**--------------------`** 
 
 1.        @Override
         public void init(directed_weighted_graph g)
