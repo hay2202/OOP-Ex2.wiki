@@ -1,6 +1,6 @@
 # (class)DWGraph_Algo
 
-------------->**Terminology of class**
+**------------->**Terminology of class****
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
