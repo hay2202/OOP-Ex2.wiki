@@ -1,6 +1,6 @@
 **wiki**
   * [Home](https://github.com/hay2202/OOP-Ex2/wiki/Home)
-  *[Results-of-the-level](https://github.com/hay2202/OOP-Ex2/wiki/Results-of-the-level)
+  *[Results of the level](https://github.com/hay2202/OOP-Ex2/wiki/Results-of-the-level)
 
 **api**
 
