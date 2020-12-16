@@ -2,7 +2,7 @@
 
 Responsible for the vertices of a graph
 
-`----------------------->**Terminology of class** `
+`-------->**Terminology of class**`
 
 - int id =  Identify the vertex we want to get.
 - int tag = Saves the length of the route from the starting point to the same vertex.
