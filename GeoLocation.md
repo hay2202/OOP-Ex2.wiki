@@ -4,7 +4,7 @@ This interface represents a geo location <x,y,z>, aka Point3D
 
 -------------->**Terminology of class**
 
--double x,y,z - Location points
+- double x,y,z - Location points
 
 
 #--------------------------->**Realizations**<--------------------------------#
