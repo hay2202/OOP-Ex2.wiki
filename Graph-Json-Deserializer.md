@@ -15,8 +15,8 @@ no
 
 ------------------------------
 
-1.            @Override
-            public directed_weighted_graph deserialize(JsonElement json, Type type, JsonDeserializationContext jsonDeserializationContext) throws JsonParseException 
+*           @Override
+            public directed_weighted_graph deserialize(JsonElement json, Type type, JsonDeserializationContext jsonDeserializationContext)                   throws JsonParseException 
             
             //Gets json and composes our graph from it
 
