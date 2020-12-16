@@ -1,3 +1,5 @@
+uses:api
+
 # `(class)Edge`
 
  Responsible for the vertices of a graph
