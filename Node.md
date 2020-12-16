@@ -1,4 +1,4 @@
-`**Details of the department**`
+# (class)Node
 
 Responsible for the vertices of a graph
 
