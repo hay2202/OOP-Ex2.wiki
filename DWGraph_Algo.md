@@ -1,16 +1,13 @@
 # (class)DWGraph_Algo
 
-**`------------->**Terminology of class`****
+**`------------->**Terminology of class`**
 
-import com.google.gson.Gson;
-import com.google.gson.GsonBuilder;
-
-import java.io.*;
-import java.util.*;
-
-directed_weighted_graph graph- Contains the graph we are working with
-
-HashMap<Integer, Integer> path -Contains the route from the source to the end point.
+- import com.google.gson.Gson;
+- import com.google.gson.GsonBuilder;
+- import java.io.*;
+- import java.util.*;
+- directed_weighted_graph graph- Contains the graph we are working with
+- HashMap<Integer, Integer> path -Contains the route from the source to the end point.
 
 **`#-----------> **Dijkstra Algorithm**<---------------------#`**
 
