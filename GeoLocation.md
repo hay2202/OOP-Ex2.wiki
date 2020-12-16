@@ -7,11 +7,13 @@ This interface represents a geo location <x,y,z>, aka Point3D
 -double x,y,z - Location points
 
 
-#--------------------------->Realizations<--------------------------------#
+#--------------------------->**Realizations**<--------------------------------#
 
---->constructor---> public GeoLocation(double x, double y, double z)
+--->**constructor**---> public GeoLocation(double x, double y, double z)
 
-{-------------------Realizations of  Interfaces--------------------}
+
+
+{-------------------**Realizations of  Interfaces**--------------------}
 
 ------------------------------
 
