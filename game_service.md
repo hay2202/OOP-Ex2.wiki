@@ -1,4 +1,4 @@
-### (interface)game_service
+## (interface)game_service
 
 This interface represents the main functionality of the game-server, allowing a User
 
