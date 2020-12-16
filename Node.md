@@ -2,7 +2,7 @@
 
 Responsible for the vertices of a graph
 
-` Terminology of class`
+**` Terminology of class`**
 ***
 
 
