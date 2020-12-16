@@ -24,8 +24,6 @@ This class is responsible for the agents in the game
 
 - CL_Pokemon _curr_fruit = 
 
-- long _sg_dt = 
-
 -List<node_data> path = The agent's route you have to go through to get to Pokemon
 
 -double _value = the value of agent 
