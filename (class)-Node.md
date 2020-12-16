@@ -27,14 +27,19 @@ Responsible for the vertices of a graph
 
 1.     @Override
         public int getKey()   
-        / / Returns the key (id) associated with this node.
+       
+        // Returns the key (id) associated with this node.
 ---------------
-2. @Override
-        public geo_location getLocation() / /     * Returns the location of this node, if
+2.      @Override
+        public geo_location getLocation()
+        
+        //* Returns the location of this node, if
         * none return null.
 ---------------
-3.   @Override
-    public void setLocation(geo_location p)/ /      * Allows changing this node's location.
+3.            @Override
+            public void setLocation(geo_location p)
+
+           // * Allows changing this node's location.
             * @param p - new new location  (position) of this node.
 
 ---------------
