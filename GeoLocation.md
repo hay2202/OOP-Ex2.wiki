@@ -1,6 +1,6 @@
 # (class)GeoLocation
 
-This interface represents a geo location <x,y,z>, aka Point3D
+This represents a geo location <x,y,z>, aka Point3D
 
 -------------->**Terminology of class**
 
