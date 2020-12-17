@@ -4,13 +4,13 @@ This class is responsible for the pokemon in the game
 
 **----------->Terminology of class**
 
-- edge_data _edge= The rib on which the Pokemon is located
+- edge_data _edge= The edge on which the Pokemon is located
 
 - double _value= the value of pokemon 
 
 - int _type = the type of pokemon
 
-- Point3D _pos = the location of agent
+- Point3D _pos = the location of pokemon
 
 - int tagged = Responsible for mark Pokemon
 
