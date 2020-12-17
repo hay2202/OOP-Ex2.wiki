@@ -6,23 +6,17 @@ This class is responsible for the agents in the game
 
 - double EPS = 0.0001;
 
-- int _count = 0;
-
-- int _seed = 3331;
-
 - int _id = the id of agent
 
 - geo_location _pos = the location of agent
 
 - double _speed = speed of agent
 
-- edge_data _curr_edge = 
+- edge_data _curr_edge = the current edge the agent located
 
 - node_data _curr_node = 
 
 -directed_weighted_graph _gg = The graph we work with
-
-- CL_Pokemon _curr_fruit = 
 
 -List<node_data> path = The agent's route you have to go through to get to Pokemon
 
@@ -99,19 +93,12 @@ This class is responsible for the agents in the game
 ------------------------------
 16)     public void set_curr_fruit(CL_Pokemon curr_fruit) 
 ------------------------------
-17)     public void set_SDT(long ddtt)
 
-------------------------------
-18)     public long get_sg_dt()
-
-------------------------------
-19)     public void set_sg_dt(long _sg_dt) 
-------------------------------
-20)     public List<node_data> getPath ()
+17)     public List<node_data> getPath ()
 
         // get the path of agent 
 ------------------------------
-21)     public void setPath (List<node_data> p )
+18)     public void setPath (List<node_data> p )
 
         // set the path of agent 
 ------------------------------
