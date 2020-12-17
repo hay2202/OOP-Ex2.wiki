@@ -11,16 +11,17 @@ Responsible for the lecture of the game
 
 ### #------------>Realizations<------------------#
 
-//constructor of class: no
+         //constructor of class: no
 
 
-{-------------------Methods--------------------}
-
-------------------------------
 
 1)      public static void main(String[] a)
 
         //Running our game
+
+{-------------------Methods--------------------}
+
+
 ------------------------------
 
 2)           @Override
