@@ -37,8 +37,6 @@ Responsible for the lecture of the game
 4)      private static int nextNode(directed_weighted_graph g, CL_Agent ag)
      
         // algorithm to choose the next node of each agent
-           @param g
-           @param ag
            @return node_id of the next destination.
 ------------------------------
 5)      private void init(game_service game, directed_weighted_graph gg)
