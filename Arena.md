@@ -12,12 +12,6 @@ This class represents a multi Agents Arena which move on a graph - grabs Pokemon
 
 - ArrayList<CL_Pokemon> _pokemons = List all the pokemon in the game
 
-- List<String> _info =
-
-- Point3D MIN = new Point3D(0, 100,0) = 
-
--Point3D MAX = new Point3D(0, 100,0) =
-
 -game_service game =Our game server.
 
 **#---------->Realizations<---------------------#**
@@ -53,47 +47,37 @@ public Arena(directed_weighted_graph gg , game_service game )
         //Receiving the graph
         
 ------------------------------
-6)     public List<String> get_info()
-        
-------------------------------
-7)     public game_service getGame()
+6)     public game_service getGame()
 
         //Receiving the  game
 
 ------------------------------
-8)      public static List<CL_Agent> getAgents(String aa, directed_weighted_graph gg)
+7)      public static List<CL_Agent> getAgents(String aa, directed_weighted_graph gg)
 
         // Receiving agents from the server in the form of json and revenue for the game
 ------------------------------
-9)      public static synchronized ArrayList<CL_Pokemon> json2Pokemons(String fs)
+8)      public static synchronized ArrayList<CL_Pokemon> json2Pokemons(String fs)
 
         // Receiving pokemon from the server in the form of json and revenue for the game
 ------------------------------
-10)     public static void updateEdge(CL_Pokemon fr, directed_weighted_graph g)
+9)     public static void updateEdge(CL_Pokemon fr, directed_weighted_graph g)
 
         //Pokemon's edge update
 ------------------------------
-11)     public  void refresh() 
+10)     public  void refresh() 
 
         //Updating agents and Pokemon
 ------------------------------
-12)     private void setAgentPos()
+11)     private void setAgentPos()
 
         //Enter the location of the agent
 
 ------------------------------
-13)     private static class valueComp implements Comparator<CL_Pokemon>  {
+12)     private static class valueComp implements Comparator<CL_Pokemon>  {
         @Override
             public int compare(CL_Pokemon o1, CL_Pokemon o2) 
             }
 
         // inner class for using Comparator. this is for manage priority queue
         * compare the value of each pokemon.
-------------------------------
-==============>$$$
-------------------------------
-------------------------------
-------------------------------
-------------------------------
-------------------------------
 ------------------------------
