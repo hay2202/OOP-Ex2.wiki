@@ -1,7 +1,7 @@
 
 # `(class)Edge`
 
- Responsible for the vertices of a graph
+ Responsible for the edge of a graph
  
 ---------------->**Terminology of class**
  
