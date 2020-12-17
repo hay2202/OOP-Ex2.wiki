@@ -24,6 +24,6 @@ Contains the game run file, game arena, Pokemon, and agents. In addition it cont
 * [CL_Agent](https://github.com/hay2202/OOP-Ex2/wiki/CL_Agent) - This class is responsible for the agents in the game.
 * [CL_Pokemon](https://github.com/hay2202/OOP-Ex2/wiki/CL_Pokemon) - This class is responsible for the pokemon in the game
 * [MyFrame](https://github.com/hay2202/OOP-Ex2/wiki/MyFrame) - This class represents a GUI class to present a game on a graph .
-* [MyPanel](https://github.com/hay2202/OOP-Ex2/wiki/MyPanel) - 
+* [MyPanel](https://github.com/hay2202/OOP-Ex2/wiki/MyPanel) - Responsible for drawing the graph and its participants.
 
 
