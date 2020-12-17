@@ -8,6 +8,7 @@ Responsible for the lecture of the game
     * long playerID = the id of player.
     * int  num_level = level of the game .
     * dw_graph_algorithms gAlgo = Graph for performing algorithms.
+    * LinkedList<Integer>[] passed = Contains the Pokemon that the agents are targeting
 
 ### #------------>Realizations<------------------#
 
@@ -54,4 +55,9 @@ Responsible for the lecture of the game
 8)     private static CL_Pokemon nearestPokemon( CL_Agent ag)
 
        //this algorithm find the nearest pokemon with the given agent by using DWGraph_Algo function.
+------------------------------
+
+9)     public boolean isStuck( int key)
+
+       ////this function check if there is agent stuck on edge if so changing dt
 ------------------------------
